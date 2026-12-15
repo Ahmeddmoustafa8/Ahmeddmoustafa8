@@ -15,18 +15,17 @@ Third-year AI Engineering student at New Ismailia National University (expected 
 
 | Repository | What it is |
 | --- | --- |
-| [arabic-sentiment-arabert](https://github.com/ahmedblasy910-commits/arabic-sentiment-arabert) | Fine-tuning AraBERT to classify the sentiment of Arabic text |
-| [egyptian-hieroglyphs-cv](https://github.com/ahmedblasy910-commits/egyptian-hieroglyphs-cv) | Image processing on photos of Egyptian hieroglyphic inscriptions with OpenCV |
-| [n8n-shipment-tracking](https://github.com/ahmedblasy910-commits/n8n-shipment-tracking) | An n8n workflow that turns carrier tracking webhooks into customer notifications and a post-delivery survey |
+| [arabic-sentiment-arabert](https://github.com/Ahmeddmoustafa8/arabic-sentiment-arabert) | Fine-tuning AraBERT to classify the sentiment of Arabic text |
+| [egyptian-hieroglyphs-cv](https://github.com/Ahmeddmoustafa8/egyptian-hieroglyphs-cv) | Image processing on photos of Egyptian hieroglyphic inscriptions with OpenCV |
+| [n8n-shipment-tracking](https://github.com/Ahmeddmoustafa8/n8n-shipment-tracking) | An n8n workflow that turns carrier tracking webhooks into customer notifications and a post-delivery survey |
 
 ## Right now
 
-- Studying: [the course or topic you are on this month]
 - Looking for: a part-time or internship AI/ML role, remote from Egypt, that fits around university hours
 
 ## Contact
 
-- Email: ahmedblasy910@gmail.com
+- Email: [ahmedblasy910@gmail.com](mailto:ahmedblasy910@gmail.com)
 - LinkedIn: [Ahmed Moustafa](https://www.linkedin.com/in/ahmed-moustafa-6226b638b)
 
 ---
