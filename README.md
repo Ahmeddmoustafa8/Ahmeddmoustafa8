@@ -22,6 +22,7 @@ Third-year AI Engineering student at New Ismailia National University (expected 
 | [car-showroom-database](https://github.com/Ahmeddmoustafa8/car-showroom-database) | SQL Server schema for a car showroom: 12 tables with keys and constraints, views, indexes, procedures and triggers |
 | [adaptive-traffic-light-rl](https://github.com/Ahmeddmoustafa8/adaptive-traffic-light-rl) | Team project comparing Q-Learning, DQN and REINFORCE for adaptive traffic light control. My part is the Q-Learning controller |
 | [ml-ensemble-comparison](https://github.com/Ahmeddmoustafa8/ml-ensemble-comparison) | Tkinter app that trains and compares seven ensemble and tree models on two datasets, with a genetic-algorithm neural network and a PDF report export |
+| [crack-detection-nn](https://github.com/Ahmeddmoustafa8/crack-detection-nn) | Four neural networks (FFNN, LSTM, CNN, CNN with L2) classifying building images as cracked or intact on the Bangunan Retak dataset |
 | [n8n-shipment-tracking](https://github.com/Ahmeddmoustafa8/n8n-shipment-tracking) | An n8n workflow that turns carrier tracking webhooks into customer notifications and a post-delivery survey |
 
 I also forked [Complaint-Intelligence](https://github.com/Ahmeddmoustafa8/Complaint-Intelligence), a retrieval-augmented-generation chatbot over consumer complaints built with React, FastAPI and Pinecone, originally by [alinasr2pp0](https://github.com/alinasr2pp0).
@@ -39,4 +40,4 @@ I also forked [Complaint-Intelligence](https://github.com/Ahmeddmoustafa8/Compla
 
 ---
 
-**بالعربي:** طالب هندسة ذكاء اصطناعي في السنة الثالثة بجامعة الإسماعيلية الجديدة، متوقع التخرج 2028. أعمل بـ Python وPyTorch وHugging Face وOpenCV، وأستخدم n8n في الأتمتة. المشاريع الموجودة هنا أكاديمية وشخصية: تحليل مشاعر عربي بموديل AraBERT، وتصنيف رموز الهيروغليفية بشبكة عصبية، ونظام خبير للترشيح للسفر، ومعالجة إشارات لبيانات حساس دخان، وقاعدة بيانات لمعرض سيارات، ومشروع جماعي للتعلم المعزز على إشارات المرور (جزئي فيه Q-Learning)، وتطبيق مقارنة موديلات ensemble، وشغل أتمتة بـ n8n. كله شغل دراسة ومش شغل إنتاجي، وبحثت عن فرصة تدريب أو عمل part-time عن بعد يناسب مواعيد الجامعة.
+**بالعربي:** طالب هندسة ذكاء اصطناعي في السنة الثالثة بجامعة الإسماعيلية الجديدة، متوقع التخرج 2028. أعمل بـ Python وPyTorch وHugging Face وOpenCV، وأستخدم n8n في الأتمتة. المشاريع الموجودة هنا أكاديمية وشخصية: تحليل مشاعر عربي بموديل AraBERT، وتصنيف رموز الهيروغليفية بشبكة عصبية، ونظام خبير للترشيح للسفر، ومعالجة إشارات لبيانات حساس دخان، وقاعدة بيانات لمعرض سيارات، ومشروع جماعي للتعلم المعزز على إشارات المرور (جزئي فيه Q-Learning)، وتطبيق مقارنة موديلات ensemble، وكشف شقوق المباني بأربع شبكات عصبية (FFNN وLSTM وCNN وCNN مع L2)، وشغل أتمتة بـ n8n. كله شغل دراسة ومش شغل إنتاجي، وبحثت عن فرصة تدريب أو عمل part-time عن بعد يناسب مواعيد الجامعة.
