@@ -15,6 +15,7 @@ Third-year AI Engineering student at New Ismailia National University (expected 
 
 | Repository | What it is |
 | --- | --- |
+| [OmniLoop](https://github.com/Ahmeddmoustafa8/OmniLoop) | Team project, forked from [el-shrabasy/OmniLoop](https://github.com/el-shrabasy/OmniLoop): an n8n + FastAPI/PuLP automation stack for an online shoe store, covering Shopify order intake, WhatsApp confirmation, Telegram packing approval, courier tracking, returns and AI-assisted restocking |
 | [arabic-sentiment-arabert](https://github.com/Ahmeddmoustafa8/arabic-sentiment-arabert) | Fine-tuning AraBERT to classify the sentiment of Arabic tweets, compared against TF-IDF + logistic regression and an LSTM |
 | [egyptian-hieroglyphs-cv](https://github.com/Ahmeddmoustafa8/egyptian-hieroglyphs-cv) | PyTorch CNN that classifies hieroglyph signs into 172 Gardiner codes and prints the sign's meaning |
 | [travel-expert-system](https://github.com/Ahmeddmoustafa8/travel-expert-system) | Rule-based travel recommender on experta, with a dynamic knowledge base, typed facts and certainty factors |
