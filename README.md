@@ -15,7 +15,7 @@ Third-year AI Engineering student at New Ismailia National University (expected 
 
 | Repository | What it is |
 | --- | --- |
-| [OmniLoop](https://github.com/Ahmeddmoustafa8/OmniLoop) | Team project on a live online shoe store, forked from [el-shrabasy/OmniLoop](https://github.com/el-shrabasy/OmniLoop): an n8n + FastAPI/PuLP automation stack. My part: the shipping company workflow (courier waybill and tracking simulation), the tracking flow (carrier status normalization, Shopify fulfilment sync, customer tracking and out-for-delivery alerts) and the post-delivery survey |
+| [image-forgery-detection](https://github.com/Ahmeddmoustafa8/image-forgery-detection) | Dual-stream EfficientNet network that flags an edited image and draws the tampered region, plus a detector for AI-generated images, using ELA and SRM forensic features (ELE 361 coursework) |
 | [arabic-sentiment-arabert](https://github.com/Ahmeddmoustafa8/arabic-sentiment-arabert) | Fine-tuning AraBERT to classify the sentiment of Arabic tweets, compared against TF-IDF + logistic regression and an LSTM |
 | [egyptian-hieroglyphs-cv](https://github.com/Ahmeddmoustafa8/egyptian-hieroglyphs-cv) | PyTorch CNN that classifies hieroglyph signs into 172 Gardiner codes and prints the sign's meaning |
 | [travel-expert-system](https://github.com/Ahmeddmoustafa8/travel-expert-system) | Rule-based travel recommender on experta, with a dynamic knowledge base, typed facts and certainty factors |
@@ -25,6 +25,7 @@ Third-year AI Engineering student at New Ismailia National University (expected 
 | [ml-ensemble-comparison](https://github.com/Ahmeddmoustafa8/ml-ensemble-comparison) | Tkinter app that trains and compares seven ensemble and tree models on two datasets, with a genetic-algorithm neural network and a PDF report export |
 | [crack-detection-nn](https://github.com/Ahmeddmoustafa8/crack-detection-nn) | Four neural networks (FFNN, LSTM, CNN, CNN with L2) classifying building images as cracked or intact on the Bangunan Retak dataset |
 | [n8n-shipment-tracking](https://github.com/Ahmeddmoustafa8/n8n-shipment-tracking) | An n8n workflow that turns carrier tracking webhooks into customer notifications and a post-delivery survey |
+| [OmniLoop](https://github.com/Ahmeddmoustafa8/OmniLoop) | Team project on a live online shoe store, forked from [el-shrabasy/OmniLoop](https://github.com/el-shrabasy/OmniLoop): an n8n + FastAPI/PuLP automation stack. My part: the shipping company workflow (courier waybill and tracking simulation), the tracking flow (carrier status normalization, Shopify fulfilment sync, customer tracking and out-for-delivery alerts) and the post-delivery survey |
 
 I also forked [Complaint-Intelligence](https://github.com/Ahmeddmoustafa8/Complaint-Intelligence), a retrieval-augmented-generation chatbot over consumer complaints built with React, FastAPI and Pinecone, originally by [alinasr2pp0](https://github.com/alinasr2pp0).
 
